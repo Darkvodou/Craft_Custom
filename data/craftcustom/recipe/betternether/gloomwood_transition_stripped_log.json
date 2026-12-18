@@ -1,0 +1,19 @@
+{
+    "fabric:load_conditions": [
+        {
+            "condition": "fabric:all_mods_loaded",
+            "values": ["betternether"]
+        }
+    ],
+    "type": "minecraft:crafting_shapeless",
+    "category": "building",
+    "ingredients": [
+        "betternether:gloomwood_stripped_log",
+        "betternether:gloomwood_dark_stripped_log"
+    ],
+    "result": {
+        "id": "betternether:gloomwood_transition_stripped_log",
+        "count": 2
+    },
+    "group": "gloomwood_transition"
+}

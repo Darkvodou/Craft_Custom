@@ -1,0 +1,23 @@
+{
+    "fabric:load_conditions": [
+        {
+            "condition": "fabric:all_mods_loaded",
+            "values": ["betterend"]
+        }
+    ],
+    "type": "minecraft:crafting_shaped",
+    "category": "building",
+    "key": {
+        "A": "betterend:smaragdant_crystal",
+        "B": "betterend:crystal_shards"
+    },
+    "pattern": [
+        "AAA",
+        "ABA",
+        "AAA"
+    ],
+    "result": {
+        "id": "betterend:budding_smaragdant_crystal",
+        "count": 1
+    }
+}
